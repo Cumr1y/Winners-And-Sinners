@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Winners & Sinners — Tienda de ropa alternativa. Encuentra tu estilo oscuro, gótico y único." />
+  <title>Winners &amp; Sinners — Ropa Alternativa</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ ANNOUNCEMENT BAR ═══════════════ -->
+  <div class="announcement-bar">
+    🔥 Envío gratis en compras mayores a $999 MXN &nbsp;|&nbsp; Nuevas colecciones cada quincena &nbsp;|&nbsp; 10% de descuento en tu primera compra
+  </div>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="container">
+      <!-- Logo -->
+      <a href="#inicio" class="navbar-logo" aria-label="Winners & Sinners — Inicio">
+        Winners <span>&amp;</span> Sinners
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="navbar-links" role="list">
+        <li><a href="#inicio"    class="active">Inicio</a></li>
+        <li><a href="#colecciones">Colecciones</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <!-- Icons -->
+      <div class="navbar-icons">
+        <a href="#" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="#" aria-label="Mi cuenta"><i class="fa-regular fa-user"></i></a>
+        <a href="#" aria-label="Lista de deseos"><i class="fa-regular fa-heart"></i></a>
+        <a href="#" class="cart-badge" aria-label="Carrito (2 artículos)">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <sup aria-hidden="true">2</sup>
+        </a>
+      </div>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" aria-label="Abrir menú" aria-expanded="false" onclick="openMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <div class="mobile-menu-inner">
+      <button class="mobile-menu-close" aria-label="Cerrar menú" onclick="closeMenu()">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <a href="#inicio"       onclick="closeMenu()">Inicio</a>
+      <a href="#colecciones"  onclick="closeMenu()">Colecciones</a>
+      <a href="#productos"    onclick="closeMenu()">Productos</a>
+      <a href="#nosotros"     onclick="closeMenu()">Nosotros</a>
+      <a href="#contacto"     onclick="closeMenu()">Contacto</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section class="hero" id="inicio" aria-label="Sección principal">
+      <div class="hero-bg" role="img" aria-label="Modelo con ropa alternativa"></div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Nueva Colección 2025</p>
+          <h1 class="hero-title">
+            Viste tu<br /><span>Oscuridad</span>
+          </h1>
+          <p class="hero-subtitle">
+            Ropa alternativa, gótica y oscura para quienes se niegan a encajar.
+            Diseños únicos que hablan por ti.
+          </p>
+          <div class="hero-cta">
+            <a href="#productos" class="btn btn-solid">Ver Colección</a>
+            <a href="#nosotros"  class="btn">Nuestra Historia</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ═══════════════ MARQUEE ═══════════════ -->
+    <div class="marquee-section" aria-hidden="true">
+      <div class="marquee-track">
+        <!-- duplicated for seamless loop -->
+        <span>⚔ Gothic</span><span>⚔ Alternative</span><span>⚔ Dark Fashion</span>
+        <span>⚔ Punk</span><span>⚔ Streetwear</span><span>⚔ Occult</span>
+        <span>⚔ Winners &amp; Sinners</span><span>⚔ Dark Romance</span>
+        <span>⚔ Gothic</span><span>⚔ Alternative</span><span>⚔ Dark Fashion</span>
+        <span>⚔ Punk</span><span>⚔ Streetwear</span><span>⚔ Occult</span>
+        <span>⚔ Winners &amp; Sinners</span><span>⚔ Dark Romance</span>
+      </div>
+    </div>
+
+    <!-- ═══════════════ CATEGORIES ═══════════════ -->
+    <section class="categories" id="colecciones" aria-label="Colecciones destacadas">
+      <div class="container">
+        <h2 class="section-title">Explora nuestras <span>Colecciones</span></h2>
+        <div class="section-divider" role="presentation"></div>
+        <div class="categories-grid">
+
+          <article class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600&q=80"
+              alt="Colección Gothic — ropa oscura y estilo gótico"
+              loading="lazy"
+            />
+            <div class="category-card-overlay">
+              <h3>Gothic</h3>
+              <a href="#productos">Explorar</a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&q=80"
+              alt="Colección Punk — chaquetas y accesorios punk"
+              loading="lazy"
+            />
+            <div class="category-card-overlay">
+              <h3>Punk</h3>
+              <a href="#productos">Explorar</a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80"
+              alt="Colección Dark Streetwear"
+              loading="lazy"
+            />
+            <div class="category-card-overlay">
+              <h3>Dark Street</h3>
+              <a href="#productos">Explorar</a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&q=80"
+              alt="Accesorios alternativos"
+              loading="lazy"
+            />
+            <div class="category-card-overlay">
+              <h3>Accesorios</h3>
+              <a href="#productos">Explorar</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ PRODUCTS ═══════════════ -->
+    <section class="products" id="productos" aria-label="Productos destacados">
+      <div class="container">
+        <h2 class="section-title">Productos <span>Destacados</span></h2>
+        <div class="section-divider" role="presentation"></div>
+
+        <!-- Filter Buttons -->
+        <div class="products-filter" role="group" aria-label="Filtrar productos">
+          <button class="filter-btn active" type="button">Todos</button>
+          <button class="filter-btn" type="button">Gothic</button>
+          <button class="filter-btn" type="button">Punk</button>
+          <button class="filter-btn" type="button">Streetwear</button>
+          <button class="filter-btn" type="button">Accesorios</button>
+        </div>
+
+        <div class="products-grid">
+
+          <!-- Product 1 -->
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=500&q=80"
+                alt="Chaqueta Gothic Oversize"
+                loading="lazy"
+              />
+              <span class="product-badge">Nuevo</span>
+              <div class="product-actions">
+                <button class="product-action-btn" type="button" aria-label="Agregar a lista de deseos">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Agregar al carrito">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Gothic</p>
+              <h3 class="product-name">Chaqueta Gothic Oversize</h3>
+              <div class="product-price">
+                <span class="price-current">$1,299 MXN</span>
+                <span class="price-original">$1,699 MXN</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=500&q=80"
+                alt="Pantalón Cargo Dark"
+                loading="lazy"
+              />
+              <div class="product-actions">
+                <button class="product-action-btn" type="button" aria-label="Agregar a lista de deseos">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Agregar al carrito">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Dark Street</p>
+              <h3 class="product-name">Pantalón Cargo Dark</h3>
+              <div class="product-price">
+                <span class="price-current">$899 MXN</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=500&q=80"
+                alt="Corset Lace-Up"
+                loading="lazy"
+              />
+              <span class="product-badge">Oferta</span>
+              <div class="product-actions">
+                <button class="product-action-btn" type="button" aria-label="Agregar a lista de deseos">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Agregar al carrito">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Gothic</p>
+              <h3 class="product-name">Corset Lace-Up</h3>
+              <div class="product-price">
+                <span class="price-current">$749 MXN</span>
+                <span class="price-original">$999 MXN</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80"
+                alt="Botas Platform"
+                loading="lazy"
+              />
+              <div class="product-actions">
+                <button class="product-action-btn" type="button" aria-label="Agregar a lista de deseos">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Agregar al carrito">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Accesorios</p>
+              <h3 class="product-name">Botas Platform</h3>
+              <div class="product-price">
+                <span class="price-current">$1,850 MXN</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500&q=80"
+                alt="Hoodie Occult Print"
+                loading="lazy"
+              />
+              <span class="product-badge">Nuevo</span>
+              <div class="product-actions">
+                <button class="product-action-btn" type="button" aria-label="Agregar a lista de deseos">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Agregar al carrito">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Dark Street</p>
+              <h3 class="product-name">Hoodie Occult Print</h3>
+              <div class="product-price">
+                <span class="price-current">$699 MXN</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=500&q=80"
+                alt="Collar de Cadena"
+                loading="lazy"
+              />
+              <div class="product-actions">
+                <button class="product-action-btn" type="button" aria-label="Agregar a lista de deseos">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Vista rápida">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+                <button class="product-action-btn" type="button" aria-label="Agregar al carrito">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Accesorios</p>
+              <h3 class="product-name">Collar de Cadena</h3>
+              <div class="product-price">
+                <span class="price-current">$349 MXN</span>
+                <span class="price-original">$499 MXN</span>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.products-grid -->
+
+        <div style="text-align:center; margin-top:3rem;">
+          <a href="#" class="btn">Ver todos los productos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ PROMO BANNER ═══════════════ -->
+    <section class="banner" aria-label="Banner promocional">
+      <div class="banner-bg" role="img" aria-label="Modelo con outfit punk"></div>
+      <div class="container">
+        <div class="banner-content">
+          <span class="banner-tag">Colección Limitada</span>
+          <h2 class="banner-title">Dark Romance<br />SS&nbsp;2025</h2>
+          <p class="banner-subtitle">
+            Una colección íntima e intensa donde el terciopelo negro se encuentra
+            con el encaje rojo sangre. Piezas únicas para quienes viven en las sombras.
+          </p>
+          <a href="#productos" class="btn btn-solid">Descubrir</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ FEATURES ═══════════════ -->
+    <section class="features" aria-label="Beneficios de la tienda">
+      <div class="container">
+        <div class="features-grid">
+
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <h4>Envío Rápido</h4>
+            <p>Entrega en 3-5 días hábiles a toda la república</p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <i class="fa-solid fa-rotate-left"></i>
+            </div>
+            <h4>30 Días</h4>
+            <p>Devoluciones y cambios sin complicaciones</p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h4>Pago Seguro</h4>
+            <p>Transacciones 100% protegidas y encriptadas</p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <h4>Soporte 24/7</h4>
+            <p>Estamos aquí para resolver tus dudas</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ ABOUT ═══════════════ -->
+    <section class="about" id="nosotros" aria-label="Sobre Winners and Sinners">
+      <div class="container">
+        <div class="about-inner">
+
+          <div class="about-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=700&q=80"
+              alt="Fotografía editorial de moda alternativa"
+              loading="lazy"
+            />
+            <div class="about-image-accent" aria-hidden="true"></div>
+          </div>
+
+          <div class="about-text">
+            <h2 class="section-title">Sobre <span>Nosotros</span></h2>
+            <div class="section-divider" role="presentation"></div>
+            <p>
+              <strong>Winners &amp; Sinners</strong> nació de la necesidad de tener
+              un espacio donde la moda alternativa tuviera voz propia. Desde 2019,
+              diseñamos y curamos piezas que celebran la oscuridad, la rebeldía y
+              la autoexpresión sin límites.
+            </p>
+            <p>
+              Cada prenda es seleccionada o diseñada pensando en personas que se
+              niegan a seguir las tendencias masivas. Aquí encuentras gótico, punk,
+              dark academia, y todo lo que vive entre las sombras de la moda convencional.
+            </p>
+            <p>
+              Somos <em>ganadores</em> porque nos atrevemos. Somos <em>pecadores</em>
+              porque no pedimos perdón por ello.
+            </p>
+
+            <div class="about-stats">
+              <div class="stat">
+                <h3>+500</h3>
+                <p>Diseños únicos</p>
+              </div>
+              <div class="stat">
+                <h3>5K+</h3>
+                <p>Clientes fieles</p>
+              </div>
+              <div class="stat">
+                <h3>6</h3>
+                <p>Años en el mercado</p>
+              </div>
+            </div>
+
+            <a href="#contacto" class="btn">Contáctanos</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+    <section class="testimonials" aria-label="Opiniones de clientes">
+      <div class="container">
+        <h2 class="section-title">Lo que dicen nuestros <span>Clientes</span></h2>
+        <div class="section-divider" role="presentation"></div>
+
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card">
+            <p class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</p>
+            <p class="testimonial-text">
+              "Increíble calidad y el envío fue rapidísimo. La chaqueta gothic superó
+              todas mis expectativas. Definitivamente mi tienda favorita."
+            </p>
+            <div class="testimonial-author">
+              <img
+                class="testimonial-avatar"
+                src="https://i.pravatar.cc/80?img=47"
+                alt="Avatar de Valeria M."
+                loading="lazy"
+              />
+              <div>
+                <p class="testimonial-name">Valeria M.</p>
+                <p class="testimonial-handle">@val.darkside</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</p>
+            <p class="testimonial-text">
+              "Por fin una tienda que entiende lo que buscamos. Diseños únicos que no
+              encuentras en ningún otro lugar. Mis corsets de aquí son mi orgullo."
+            </p>
+            <div class="testimonial-author">
+              <img
+                class="testimonial-avatar"
+                src="https://i.pravatar.cc/80?img=10"
+                alt="Avatar de Rodrigo S."
+                loading="lazy"
+              />
+              <div>
+                <p class="testimonial-name">Rodrigo S.</p>
+                <p class="testimonial-handle">@rodrigo.punk</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</p>
+            <p class="testimonial-text">
+              "La atención al cliente es excelente y los productos tienen una
+              calidad altísima para el precio. Compré botas y llegaron perfectas."
+            </p>
+            <div class="testimonial-author">
+              <img
+                class="testimonial-avatar"
+                src="https://i.pravatar.cc/80?img=32"
+                alt="Avatar de Aline T."
+                loading="lazy"
+              />
+              <div>
+                <p class="testimonial-name">Aline T.</p>
+                <p class="testimonial-handle">@aline_gothique</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ NEWSLETTER ═══════════════ -->
+    <section class="newsletter" id="contacto" aria-label="Suscríbete al newsletter">
+      <div class="container">
+        <h2 class="section-title">Únete al <span>Lado Oscuro</span></h2>
+        <div class="section-divider" role="presentation"></div>
+        <p>Suscríbete y recibe acceso anticipado a nuevas colecciones, ofertas exclusivas y contenido alternativo.</p>
+        <form class="newsletter-form" aria-label="Formulario de suscripción" onsubmit="handleSubscribe(event)">
+          <label for="email-input" class="sr-only">Correo electrónico</label>
+          <input
+            type="email"
+            id="email-input"
+            name="email"
+            placeholder="tu@correo.com"
+            required
+            autocomplete="email"
+          />
+          <button type="submit">Suscribirme</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <span class="navbar-logo">Winners <span>&amp;</span> Sinners</span>
+          <p>
+            Tu destino para la moda alternativa en México. Gótico, punk, dark
+            streetwear y más. Expresa quien realmente eres.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <nav class="footer-col" aria-label="Tienda">
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="#colecciones">Nuevos Arrivals</a></li>
+            <li><a href="#productos">Gothic</a></li>
+            <li><a href="#productos">Punk</a></li>
+            <li><a href="#productos">Dark Streetwear</a></li>
+            <li><a href="#productos">Accesorios</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Ayuda">
+          <h4>Ayuda</h4>
+          <ul>
+            <li><a href="#">Guía de Tallas</a></li>
+            <li><a href="#">Envíos y Entregas</a></li>
+            <li><a href="#">Devoluciones</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Rastrear Pedido</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Legal">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Aviso de Privacidad</a></li>
+            <li><a href="#">Términos y Condiciones</a></li>
+            <li><a href="#">Política de Cookies</a></li>
+            <li><a href="#">Nosotros</a></li>
+          </ul>
+        </nav>
+
+      </div><!-- /.footer-top -->
+
+      <div class="footer-bottom">
+        <p>© 2025 Winners &amp; Sinners. Todos los derechos reservados.</p>
+        <div class="footer-payment" aria-label="Métodos de pago aceptados">
+          <span class="payment-icon">VISA</span>
+          <span class="payment-icon">MC</span>
+          <span class="payment-icon">AMEX</span>
+          <span class="payment-icon">OXXO</span>
+          <span class="payment-icon">MercadoPago</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════ JS ════════════════ -->
+  <script>
+    /* ----- Mobile menu ----- */
+    function openMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    /* Close when clicking outside the drawer */
+    document.getElementById('mobileMenu').addEventListener('click', function (e) {
+      if (e.target === this) closeMenu();
+    });
+
+    /* ----- Filter buttons ----- */
+    document.querySelectorAll('.filter-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.filter-btn').forEach(function (b) {
+          b.classList.remove('active');
+        });
+        this.classList.add('active');
+      });
+    });
+
+    /* ----- Navbar active link on scroll ----- */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.navbar-links a');
+
+    window.addEventListener('scroll', function () {
+      var scrollY = window.scrollY;
+      sections.forEach(function (section) {
+        var top    = section.offsetTop - 100;
+        var bottom = top + section.offsetHeight;
+        var id     = section.getAttribute('id');
+        if (scrollY >= top && scrollY < bottom) {
+          navLinks.forEach(function (link) {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === '#' + id) {
+              link.classList.add('active');
+            }
+          });
+        }
+      });
+    });
+
+    /* ----- Newsletter form ----- */
+    function handleSubscribe(e) {
+      e.preventDefault();
+      var input = document.getElementById('email-input');
+      if (input.value) {
+        input.value = '';
+        input.placeholder = '¡Gracias por suscribirte! 🖤';
+        setTimeout(function () {
+          input.placeholder = 'tu@correo.com';
+        }, 3000);
+      }
+    }
+  </script>
+
+</body>
+</html>
